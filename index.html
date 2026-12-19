@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>LIROULET SECURITES GROUP — Lecture publique du groupe (démonstration Nova)</title>
+<style>
+:root{--bg:#0a1020;--panel:#111a2e;--panel2:#0e1627;--line:#26344f;--txt:#e8eefc;--muted:#93a4c3;--gold:#e8b04a;--blue:#6ea8ff;--green:#5fd6a0;--red:#ff7a7a;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(1100px 600px at 85% -10%,#1a2b4d 0,transparent 60%),var(--bg);color:var(--txt);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;font-size:16px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 60px}
+header{padding:34px 0 10px}
+.kicker{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+h1{font-size:clamp(32px,5vw,60px);line-height:1.05;margin:0 0 8px;letter-spacing:-.03em}
+h1 span{color:var(--gold)}
+.sub{font-size:clamp(17px,2vw,22px);color:var(--muted);max-width:760px;margin:0}
+.notice{margin-top:22px;border:1px solid #6a5321;background:#1c180c;color:#f1d9a2;padding:12px 16px;border-radius:12px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:28px 0}
+.stat{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stat b{display:block;font-size:clamp(26px,3vw,36px);color:var(--gold);letter-spacing:-.02em}
+.stat small{color:var(--muted);font-size:13px}
+section{margin-top:46px}
+h2{font-size:clamp(23px,3vw,32px);margin:0 0 6px;letter-spacing:-.02em}
+.lead{color:var(--muted);margin:0 0 18px;max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:var(--radius);padding:18px;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--gold),var(--blue))}
+.card h3{margin:4px 0 2px;font-size:20px}
+.tag{display:inline-block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);border:1px solid #5c4a24;border-radius:999px;padding:3px 8px;margin-bottom:8px}
+.card p{margin:8px 0 0;color:var(--muted);font-size:14px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 10px;font-size:14px;margin-top:12px}
+.kv span{color:var(--muted)}.kv b{text-align:right;font-weight:600}
+.timeline{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:18px}
+.year{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.year b{display:block;color:var(--gold);font-size:20px}.year small{color:var(--muted);font-size:12px}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel2)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--gold);font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}tr:last-child td{border-bottom:0}td.num{text-align:right;white-space:nowrap}
+.chart{background:var(--panel2);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-top:14px}
+.barrow{display:grid;grid-template-columns:160px 1fr 95px;gap:10px;align-items:center;margin:10px 0;font-size:14px}
+.bar{height:12px;border-radius:99px;background:#22314d;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--blue))}
+.qa{display:grid;grid-template-columns:260px 1fr;gap:16px}
+.qbtns{display:flex;flex-direction:column;gap:8px}
+button{font:inherit;cursor:pointer;text-align:left;border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:11px 13px;border-radius:11px}
+button:hover,button:focus{border-color:var(--gold);outline:none}
+.answer{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:var(--radius);padding:18px;min-height:140px}
+.answer h3{margin:0 0 8px;font-size:18px;color:var(--gold)}
+.answer p{margin:0 0 8px}
+.answer a{color:var(--blue)}
+.answer .src{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--panel2);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.box h3{margin:0 0 8px;font-size:18px}.box ul{margin:0;padding-left:18px;color:var(--muted)}.box li{margin:6px 0}
+ul.srcs{columns:2;column-gap:30px;font-size:14px}ul.srcs li{break-inside:avoid;margin:7px 0}ul.srcs a{color:var(--blue);word-break:break-word}
+footer{margin-top:54px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}
+.badge{display:inline-block;padding:3px 9px;border-radius:99px;font-size:11px;border:1px solid #2e6b52;color:var(--green);background:#0b231a}
+.warn{border-color:#6a5321;color:#f1d9a2;background:#1c180c}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}.qa{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}}
+@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.barrow{grid-template-columns:110px 1fr 80px}ul.srcs{columns:1}.wrap{padding:0 14px 44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<span class="kicker">Démonstration Nova · données publiques</span>
+<h1>LIROULET <span>SECURITES GROUP</span></h1>
+<p class="sub">Lecture publique d'un groupe familial : six entités, un éditeur informatique de niche, trois sociétés civiles immobilières. Données arrêtées au 19 décembre 2026.</p>
+<div class="notice">⚠️ Maquette non officielle, réalisée sans lien avec LIROULET SECURITES GROUP ni ses filiales. Aucune donnée privée. Chiffres issus de sources publiques (INSEE, INPI/RNE, BODACC, Pappers, Annuaire des Entreprises, site oxave.com) et arrondis. À vérifier avant tout usage.</div>
+</header>
+
+<div class="stats">
+<div class="stat"><b>1,798 M€</b><small>Capital social de la holding</small></div>
+<div class="stat"><b>2,18 M€</b><small>CA d'OXAVE en 2022</small></div>
+<div class="stat"><b>1,0 M€</b><small>Résultat net d'OXAVE en 2024</small></div>
+<div class="stat"><b>6</b><small>Entités dans la carte publique</small></div>
+</div>
+
+<section>
+<h2>La carte du groupe</h2>
+<p class="lead">La holding est le point de contrôle. OXAVE apporte l'activité ; FS2M et les SCI portent le patrimoine. Les liens indiqués sont ceux publiés au RNE.</p>
+<div class="grid">
+<div class="card"><span class="tag">Holding · tête de groupe</span><h3>LIROULET SECURITES GROUP</h3><p>Société civile · Lyon · SIREN 529 453 565 · créée le 08/12/2010.</p><div class="kv"><span>Capital</span><b>1 798 000 €</b><span>Activité</span><b>Holding (64.20Z)</b><span>Effectif</span><b>1-2 salariés</b><span>Comptes</span><b>Non publiés</b></div></div>
+<div class="card"><span class="tag">Filiale opérationnelle</span><h3>OXAVE CONSULTING</h3><p>SAS · Aix-en-Provence · SIREN 429 533 078 · créée le 14/02/2000. Éditeur-intégrateur : Ether, Crysalid Server.</p><div class="kv"><span>CA 2022</span><b>2,18 M€</b><span>Résultat net 2024</span><b>1,0 M€</b><span>Trésorerie 2024</span><b>1,2 M€</b><span>Effectif 2024</span><b>1-2 salariés</b></div></div>
+<div class="card"><span class="tag">Holding · participations</span><h3>FS2M</h3><p>SAS · Marseille · SIREN 529 893 224 · créée le 08/12/2010. Président : LIROULET SECURITES GROUP.</p><div class="kv"><span>Capital</span><b>359 500 €</b><span>CA 2026</span><b>0 €</b><span>Résultat net 2026</span><b>271 k€</b><span>Fonds propres</span><b>641 k€</b></div></div>
+<div class="card"><span class="tag">SCI · immobilier</span><h3>LIROULET IMMOBILIER CHAVE</h3><p>SCI · Marseille · SIREN 981 527 823 · créée le 10/11/2023. Gérant et associé : LIROULET SECURITES GROUP.</p><div class="kv"><span>Capital</span><b>100 €</b><span>Activité</span><b>Location de biens</b><span>Effectif</span><b>Non employeuse</b></div></div>
+<div class="card"><span class="tag">SCI · immobilier</span><h3>LIROULET IMMOBILIER SAINT MICHEL</h3><p>SCI · Marseille · SIREN 978 377 067 · créée le 31/07/2023. Gérant et associé : LIROULET SECURITES GROUP et Elias LIROULET.</p><div class="kv"><span>Capital</span><b>100 €</b><span>Activité</span><b>Location de biens</b><span>Effectif</span><b>Non employeuse</b></div></div>
+<div class="card"><span class="tag">SCI · immobilier · 2026</span><h3>LIROULET IMMOBILIER RUEIL MALMAISON</h3><p>SCI · Marseille · SIREN 131 730 186 · créée le 14/10/2026. Gérante : Inès Keltoum LIROULET.</p><div class="kv"><span>Capital</span><b>100 €</b><span>Activité</span><b>Location de biens</b><span>Ancienneté</span><b>2 mois</b></div></div>
+</div>
+</section>
+
+<section>
+<h2>Ce que les comptes publiés disent</h2>
+<p class="lead">OXAVE est le moteur économique. Les comptes 2023 et 2024 ont été déposés avec confidentialité partielle : le chiffre d'affaires n'est pas public sur ces deux exercices, mais le résultat net l'est.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Indicateur</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th></tr></thead>
+<tbody>
+<tr><td>Chiffre d'affaires OXAVE</td><td class="num">1,85 M€</td><td class="num">2,18 M€</td><td class="num">non public</td><td class="num">non public</td></tr>
+<tr><td>Résultat net OXAVE</td><td class="num">285 k€</td><td class="num">295 k€</td><td class="num">860 k€</td><td class="num">1,0 M€</td></tr>
+<tr><td>Fonds propres OXAVE</td><td class="num">618 k€</td><td class="num">913 k€</td><td class="num">938 k€</td><td class="num">1,18 M€</td></tr>
+<tr><td>Trésorerie OXAVE</td><td class="num">522 k€</td><td class="num">1,51 M€</td><td class="num">1,13 M€</td><td class="num">1,2 M€</td></tr>
+</tbody></table></div>
+<div class="chart">
+<div class="barrow"><span>CA OXAVE 2022</span><div class="bar"><i style="width:100%"></i></div><b>2,18 M€</b></div>
+<div class="barrow"><span>CA OXAVE 2021</span><div class="bar"><i style="width:84.7%"></i></div><b>1,85 M€</b></div>
+<div class="barrow"><span>Résultat net 2024</span><div class="bar"><i style="width:45.9%"></i></div><b>1,0 M€</b></div>
+<div class="barrow"><span>FS2M résultat 2026</span><div class="bar"><i style="width:12.4%"></i></div><b>271 k€</b></div>
+</div>
+</section>
+
+<section>
+<h2>Frise publique</h2>
+<div class="timeline">
+<div class="year"><b>2000</b><small>Création d'OXAVE CONSULTING</small></div>
+<div class="year"><b>2010</b><small>Création de LIROULET SECURITES GROUP et FS2M</small></div>
+<div class="year"><b>2011</b><small>Immatriculation RCS de la holding</small></div>
+<div class="year"><b>2023</b><small>Création des SCI Chave et Saint-Michel</small></div>
+<div class="year"><b>2024</b><small>La holding devient présidente de FS2M</small></div>
+<div class="year"><b>2026</b><small>Nouvelle SCI Rueil-Malmaison</small></div>
+</div>
+</section>
+
+<section>
+<h2>Assistant de démonstration</h2>
+<p class="lead">Réponses pré-écrites à partir du jeu de données public de cette page. Clique sur une question.</p>
+<div class="qa">
+<div class="qbtns">
+<button data-q="poids">Combien pèse OXAVE ?</button>
+<button data-q="holding">Que fait la holding ?</button>
+<button data-q="sci">Quelles SCI sont actives ?</button>
+<button data-q="direction">Qui dirige quoi ?</button>
+<button data-q="limites">Que ne dit pas le registre ?</button>
+</div>
+<div class="answer" id="answer">
+<h3>Pose une question</h3><p>Les réponses citent les données et leur source.</p><p class="src">Source : jeu de données public intégré à cette page.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Lecture : ce qui manque ou reste flou</h2>
+<div class="two">
+<div class="box"><h3>Signaux publics</h3><ul>
+<li>La holding n'a pas de site public ni de coordonnées dans les registres.</li>
+<li>Les comptes annuels de LIROULET SECURITES GROUP ne sont pas publiés sur les bases consultées.</li>
+<li>OXAVE a déposé ses comptes 2023 et 2024 avec confidentialité partielle : le CA n'est pas lisible.</li>
+<li>Le site oxave.com affiche une actualité datée 08/2023 et un périmètre de solutions très spécialisé (poste de travail, webisation mainframe).</li>
+<li>Le groupe emploie officiellement 1 à 2 salariés chez la holding et 1 à 2 chez OXAVE en 2024, pour un CA de 2,18 M€ en 2022 : modèle léger, probablement dépendant de partenaires.</li>
+</ul></div>
+<div class="box"><h3>Ce que je ne peux pas affirmer</h3><ul>
+<li>La rentabilité réelle du groupe consolidé : aucun compte consolidé public.</li>
+<li>La structure de propriété détaillée : bénéficiaires effectifs non accessibles dans les pages publiques consultées.</li>
+<li>La succession ou la gouvernance future.</li>
+<li>Les liens capitalistiques exacts de la SCI Rueil-Malmaison avec la holding : non établis dans les extraits publics.</li>
+</ul></div>
+</div>
+</section>
+
+<section>
+<h2>Sources</h2>
+<ul class="srcs">
+<li><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/529453565" target="_blank" rel="noopener">Annuaire des Entreprises — LIROULET SECURITES GROUP</a></li>
+<li><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/429533078" target="_blank" rel="noopener">Annuaire des Entreprises — OXAVE CONSULTING</a></li>
+<li><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/529893224" target="_blank" rel="noopener">Annuaire des Entreprises — FS2M</a></li>
+<li><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/981527823" target="_blank" rel="noopener">Annuaire des Entreprises — LIROULET IMMOBILIER CHAVE</a></li>
+<li><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/978377067" target="_blank" rel="noopener">Annuaire des Entreprises — LIROULET IMMOBILIER SAINT MICHEL</a></li>
+<li><a href="https://annuaire-entreprises.data.gouv.fr/entreprise/131730186" target="_blank" rel="noopener">Annuaire des Entreprises — LIROULET IMMOBILIER RUEIL MALMAISON</a></li>
+<li><a href="https://www.pappers.fr/entreprise/liroulet-securites-group-529453565" target="_blank" rel="noopener">Pappers — LIROULET SECURITES GROUP</a></li>
+<li><a href="https://www.pappers.fr/entreprise/oxave-consulting-429533078" target="_blank" rel="noopener">Pappers — OXAVE CONSULTING</a></li>
+<li><a href="https://www.pappers.fr/entreprise/fs2m-529893224" target="_blank" rel="noopener">Pappers — FS2M</a></li>
+<li><a href="http://www.oxave.com/" target="_blank" rel="noopener">Site officiel d'OXAVE</a></li>
+</ul>
+</section>
+
+<footer>
+<p>Démonstration Nova — page statique hébergée gratuitement sur GitHub Pages. Aucun traceur, aucun cookie, aucun formulaire. Données publiques arrêtées au 19 décembre 2026. Page non officielle, sans affiliation avec les sociétés citées.</p>
+</footer>
+</div>
+<script>
+const answers = {
+ poids: '<h3>Combien pèse OXAVE ?</h3><p>OXAVE CONSULTING a réalisé <b>2,18 M€ de chiffre d’affaires en 2022</b> (1,85 M€ en 2021) pour un résultat net de <b>295 k€ en 2022</b>, 860 k€ en 2023 et 1,0 M€ en 2024. Fin 2024 : fonds propres 1,18 M€ et trésorerie 1,2 M€.</p><p class="src">Sources : Pappers, Annuaire des Entreprises. Le CA 2023 et 2024 n’est pas public (confidentialité partielle).</p>',
+ holding: '<h3>Que fait la holding ?</h3><p>LIROULET SECURITES GROUP est une <b>société civile holding</b> (NAF 64.20Z) créée le 8 décembre 2010, au capital de <b>1 798 000 €</b>. Elle est présidente d’OXAVE CONSULTING et de FS2M, et gérante-associée des SCI Chave et Saint-Michel. Ses propres comptes annuels ne sont pas publiés.</p><p class="src">Sources : Annuaire des Entreprises, Pappers.</p>',
+ sci: '<h3>Quelles SCI sont actives ?</h3><p>Trois SCI figurent dans la carte : <b>LIROULET IMMOBILIER CHAVE</b> (créée en 2023), <b>LIROULET IMMOBILIER SAINT MICHEL</b> (2023) et <b>LIROULET IMMOBILIER RUEIL MALMAISON</b> (14 octobre 2026). Chacune affiche un capital social de 100 €. La dernière est gérée par Inès Keltoum LIROULET.</p><p class="src">Sources : Annuaire des Entreprises, Pappers.</p>',
+ direction: '<h3>Qui dirige quoi ?</h3><p><b>Pierre LIROULET</b> est gérant et associé de LIROULET SECURITES GROUP depuis 2011. <b>Aïcha LIROULET née EL FEDDI</b> est associée. La holding préside OXAVE CONSULTING et FS2M. <b>Elias LIROULET</b> est associé-gérant de la SCI Saint-Michel, et <b>Inès Keltoum LIROULET</b> gérante de la SCI Rueil-Malmaison.</p><p class="src">Sources : Pappers, Annuaire des Entreprises.</p>',
+ limites: '<h3>Que ne dit pas le registre ?</h3><p>Il ne donne ni le chiffre d’affaires 2023-2024 d’OXAVE, ni les comptes de la holding, ni la structure de propriété détaillée, ni la stratégie de succession. Ces informations ne sont pas publiques.</p><p class="src">Constat de transparence : ce POC ne remplace pas un entretien ni un audit.</p>'
+};
+const box = document.getElementById('answer');
+document.querySelectorAll('button[data-q]').forEach(btn => btn.addEventListener('click', () => { box.innerHTML = answers[btn.dataset.q]; }));
+</script>
+</body>
+</html>
